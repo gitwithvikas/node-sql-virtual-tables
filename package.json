@@ -1,0 +1,17 @@
+{
+  "name": "virtual-table-prap",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --watch --env-file=.env index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Vikas jadhav",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mysql2": "^3.16.3",
+    "sequelize": "^6.37.7"
+  }
+}
